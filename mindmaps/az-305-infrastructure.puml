@@ -254,15 +254,18 @@ left side
                 * VNET peering
             * Subscriptions
                 * ?
-            * IP Addresses ->
+            * IP Addresses -> no sovrapposizione
             * Segmentation
                 * VNET 
                 * subnet no sovrapposizione
-                * CIDR formato
-                    * /20 
-                    * -> suddividere per 8, 8+8+4
-                    * 4 corrisponde a 240 (128, 192, 224, 240, 248, 252, 254, 255)
-
+                * CIDR format
+                    * /20
+                    * subnet mask 255.255.240.0 
+                        * -> suddividere per 8, 8+8+4=20
+                        * 4 (binario 11110000) corrisponde a 240 (128, 192, 224, 240, 248, 252, 254, 255)
+                    * numero indirizzi 
+                        * 4096 - 5 riservati=4091 
+                        * 2^(32-20 CIDR)
             * filtering
             * NSG
             * routing
@@ -272,7 +275,21 @@ left side
                     * /16 32-16=16 2*16=65536
                 * on premise ranges -> no overlap
             * hub-spoke
-                * central point -> hub vnet
+                * central point/appliance -> hub vnet
                 * workload -> spoke vnet
+        * pattern
+            * Single VNET
+            * + VNET peering
+            * + VNET hub & spoke
+        * outbound
+            * disabled by default
+            * routing tables
+                * types
+                    * system route
+                    * UDR
+                    * from other VNET (peering)
+                    * Border Gateway Procotol (from on premise)
+                    * 
+
     * Migration
 @endmindmap
