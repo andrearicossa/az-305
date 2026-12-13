@@ -1,0 +1,236 @@
+<map version="freeplane 1.12.15">
+<!--To view this file, download free mind mapping software Freeplane from https://www.freeplane.org -->
+<bookmarks/>
+<node TEXT="Storage - SQL&#xa;(Prerequisiti)" FOLDED="false" ID="ID_191153586" CREATED="1610381622013" MODIFIED="1797098703790" ICON_SIZE="36 pt" STYLE="oval">
+<font SIZE="22"/>
+<hook NAME="MapStyle" zoom="0.3855432">
+    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" auto_compact_layout="true" fit_to_viewport="false" show_icons="BESIDE_NODES" associatedTemplateLocation="template:/BuzanMap.mm" showTagCategories="false" show_tags="UNDER_NODES" show_note_icons="true" show_icon_for_attributes="true"/>
+    <tags category_separator="::"/>
+
+<map_styles>
+<stylenode LOCALIZED_TEXT="styles.root_node" STYLE="oval" UNIFORM_SHAPE="true" VGAP_QUANTITY="24 pt">
+<font SIZE="24"/>
+<stylenode LOCALIZED_TEXT="styles.predefined" POSITION="bottom_or_right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="default" ID="ID_12905907" ICON_SIZE="12 pt" COLOR="#000000" STYLE="fork">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#000000" WIDTH="2" TRANSPARENCY="200" DASH="" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="ID_12905907" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+<font NAME="SansSerif" SIZE="10" BOLD="false" ITALIC="false"/>
+<richcontent TYPE="DETAILS" CONTENT-TYPE="plain/auto"/>
+<richcontent TYPE="NOTE" CONTENT-TYPE="plain/auto"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.details"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.tags">
+<font SIZE="10"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.attributes">
+<font SIZE="9"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.note" COLOR="#000000" BACKGROUND_COLOR="#ffffff" TEXT_ALIGN="LEFT"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.floating">
+<edge STYLE="hide_edge"/>
+<cloud COLOR="#f0f0f0" SHAPE="ROUND_RECT"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.selection" BACKGROUND_COLOR="#afd3f7" BORDER_COLOR_LIKE_EDGE="false" BORDER_COLOR="#afd3f7"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.user-defined" POSITION="bottom_or_right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="styles.topic" COLOR="#18898b" STYLE="fork">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.subtopic" COLOR="#cc3300" STYLE="fork">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.subsubtopic" COLOR="#669900">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.important" ID="ID_520072399">
+<icon BUILTIN="yes"/>
+<arrowlink COLOR="#003399" TRANSPARENCY="255" DESTINATION="ID_520072399"/>
+</stylenode>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.AutomaticLayout" POSITION="bottom_or_right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level.root" ICON_SIZE="64 pt" COLOR="#000000" STYLE="oval" SHAPE_HORIZONTAL_MARGIN="10 pt" SHAPE_VERTICAL_MARGIN="10 pt">
+<font NAME="Segoe Print" SIZE="22"/>
+<edge COLOR="#ffffff"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,1" ICON_SIZE="32 px" COLOR="#000000" BACKGROUND_COLOR="#ffffcc" STYLE="bubble" SHAPE_HORIZONTAL_MARGIN="2.6 pt" SHAPE_VERTICAL_MARGIN="2.6 pt" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="18" BOLD="false" ITALIC="true"/>
+<edge STYLE="sharp_bezier" WIDTH="8"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,2" ICON_SIZE="28 px" COLOR="#000000" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="16"/>
+<edge STYLE="bezier" WIDTH="4"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,3" ICON_SIZE="24 px" COLOR="#000000" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="14"/>
+<edge STYLE="bezier" WIDTH="3"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,4" ICON_SIZE="24 px" COLOR="#111111" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="13"/>
+<edge STYLE="bezier" WIDTH="2"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,5" ICON_SIZE="24 px" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="12"/>
+<edge STYLE="bezier" WIDTH="1"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,6" ICON_SIZE="24 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,7" ICON_SIZE="16 px">
+<font SIZE="10"/>
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,8" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,9" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,10" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,11" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+</stylenode>
+</stylenode>
+</map_styles>
+</hook>
+<hook NAME="AutomaticEdgeColor" COUNTER="16" RULE="ON_BRANCH_CREATION"/>
+<hook NAME="accessories/plugins/AutomaticLayout.properties" VALUE="ALL"/>
+<edge COLOR="#ffffff"/>
+<node TEXT="opzioni prezzo" POSITION="bottom_or_right" ID="ID_273436263" CREATED="1610381622018" MODIFIED="1797098602842" HGAP_QUANTITY="91.2683 pt" VSHIFT_QUANTITY="-30.73171 pt">
+<edge COLOR="#007c7c"/>
+<node TEXT="DTU Model" ID="ID_588194298" CREATED="1610381622019" MODIFIED="1797098611865" HGAP_QUANTITY="15.7561 pt" VSHIFT_QUANTITY="-12.29268 pt">
+<node TEXT="Core" ID="ID_720450976" CREATED="1797098611868" MODIFIED="1797098676343">
+<arrowlink DESTINATION="ID_860214373" MIDDLE_LABEL="LEGACY" STARTARROW="NONE" ENDARROW="NONE"/>
+</node>
+<node TEXT="+ Storage" ID="ID_860214373" CREATED="1797098621548" MODIFIED="1797098624803"/>
+</node>
+<node TEXT="vCore" ID="ID_1104103844" CREATED="1610381622019" MODIFIED="1797098687484">
+<node TEXT="consigliata" ID="ID_1783830574" CREATED="1797098727187" MODIFIED="1797098729564"/>
+<node TEXT="x Hybrid Cloud" ID="ID_306422600" CREATED="1797098729753" MODIFIED="1797098745716"/>
+<node TEXT="x app critiche" ID="ID_1105008975" CREATED="1797098758172" MODIFIED="1797098762220"/>
+</node>
+<node TEXT="Server Less" ID="ID_745320013" CREATED="1797098687818" MODIFIED="1797098692939">
+<node TEXT="utilizzo generico" ID="ID_1023186751" CREATED="1797098765601" MODIFIED="1797098769966"/>
+<node TEXT="auto ridimensionamento" ID="ID_343312727" CREATED="1797098770083" MODIFIED="1797098805771">
+<node TEXT="Test/Dev" ID="ID_1857181802" CREATED="1797098805774" MODIFIED="1797098810268"/>
+<node TEXT="x carico sporadico" ID="ID_1992721956" CREATED="1797098810539" MODIFIED="1797098817197"/>
+</node>
+</node>
+</node>
+<node TEXT="Tipi" POSITION="bottom_or_right" ID="ID_495676614" CREATED="1610381622019" MODIFIED="1797098717924" HGAP_QUANTITY="101.80488 pt" VSHIFT_QUANTITY="-42.14634 pt">
+<edge COLOR="#009900"/>
+<node TEXT="SQL VM" ID="ID_744391648" CREATED="1610381622019" MODIFIED="1797098827402" HGAP_QUANTITY="15.7561 pt" VSHIFT_QUANTITY="-14.92683 pt">
+<node TEXT="max compatibilità" ID="ID_1475495972" CREATED="1797098827404" MODIFIED="1797098832981"/>
+<node TEXT="utilizzo IAAS agent extension" ID="ID_1880348362" CREATED="1797098833250" MODIFIED="1797098871462"/>
+</node>
+<node TEXT="managed instance" ID="ID_903669612" CREATED="1610381622019" MODIFIED="1797098879428">
+<node TEXT="x compatibilità" ID="ID_824844728" CREATED="1797098892481" MODIFIED="1797098903995">
+<node TEXT="sql agent" ID="ID_750412919" CREATED="1797098903998" MODIFIED="1797098908637"/>
+<node TEXT="clr" ID="ID_1555190382" CREATED="1797098911761" MODIFIED="1797098913644"/>
+<node TEXT="transazioni distribuite" ID="ID_1703477866" CREATED="1797098915323" MODIFIED="1797098921237"/>
+</node>
+<node TEXT="vCore" ID="ID_279367127" CREATED="1797098985570" MODIFIED="1797098988665"/>
+<node TEXT="single" ID="ID_1665326065" CREATED="1797098879430" MODIFIED="1797098882084"/>
+<node TEXT="pool" ID="ID_50689945" CREATED="1797098886396" MODIFIED="1797098888684">
+<node TEXT="x scenari piccole istanze (condivisione)" ID="ID_451054652" CREATED="1797098954715" MODIFIED="1797098973616"/>
+</node>
+</node>
+<node TEXT="Az sql db" ID="ID_1974965135" CREATED="1797098717959" MODIFIED="1797099022131">
+<node TEXT="single" ID="ID_1544996190" CREATED="1797099022134" MODIFIED="1797099025805">
+<node TEXT="offerta gratuita" ID="ID_399314442" CREATED="1797099031962" MODIFIED="1797099048840">
+<node TEXT="10Gb" ID="ID_420319699" CREATED="1797099048840" MODIFIED="1797099054317"/>
+<node TEXT="100.000 sec vCore" ID="ID_886477261" CREATED="1797099054652" MODIFIED="1797099072620"/>
+</node>
+<node TEXT="tutte opzioni prezzo" ID="ID_1748991941" CREATED="1797099211850" MODIFIED="1797099220237"/>
+<node TEXT="max 100 Tb" ID="ID_452030588" CREATED="1797099087802" MODIFIED="1797099092428"/>
+</node>
+<node TEXT="elastic pool" ID="ID_305354909" CREATED="1797099026002" MODIFIED="1797099029286">
+<node TEXT="x molti db piccoli e indipendenti" ID="ID_1419575302" CREATED="1797099108170" MODIFIED="1797099124860"/>
+<node TEXT="paghi solo x elastic pool (condivisione)" ID="ID_655643474" CREATED="1797099126825" MODIFIED="1797099151312">
+<node TEXT="basic -&gt; 5 DTU" ID="ID_440131885" CREATED="1797099178570" MODIFIED="1797099189252"/>
+<node TEXT="Standard -&gt; 100 DTU" ID="ID_823121715" CREATED="1797099189595" MODIFIED="1797099197363"/>
+<node TEXT="Premium -&gt; 1000 DTU" ID="ID_956979298" CREATED="1797099197696" MODIFIED="1797099206548"/>
+</node>
+<node TEXT="x scalabilità verticale" ID="ID_1308417814" CREATED="1797099155639" MODIFIED="1797099164980"/>
+</node>
+</node>
+<node TEXT="service tier&#xa;(solo per servizi az)" ID="ID_402304751" CREATED="1797099257681" MODIFIED="1797099412021">
+<node TEXT="general" ID="ID_1876899169" CREATED="1797099265738" MODIFIED="1797099267764">
+<node TEXT="DTU = Standard/Basic" ID="ID_1432838387" CREATED="1797099416203" MODIFIED="1797099425086"/>
+<node TEXT="dati/log" ID="ID_1453200132" CREATED="1797099430054" MODIFIED="1797099432932">
+<node TEXT="Premium storage" ID="ID_468981385" CREATED="1797099432935" MODIFIED="1797099441831"/>
+</node>
+<node TEXT="tempdb" ID="ID_533576117" CREATED="1797099443212" MODIFIED="1797099445460">
+<node TEXT="locale" ID="ID_1420057301" CREATED="1797099445465" MODIFIED="1797099447047"/>
+</node>
+</node>
+<node TEXT="business critical" ID="ID_261198338" CREATED="1797099268050" MODIFIED="1797099271212">
+<node TEXT="DTU = Premium" ID="ID_738554913" CREATED="1797099452821" MODIFIED="1797099459703"/>
+<node TEXT="repliche" FOLDED="true" ID="ID_1551276215" CREATED="1797099460067" MODIFIED="1797099465900">
+<node TEXT="" ID="ID_634718679" CREATED="1797099506420" MODIFIED="1797099506420">
+<hook NAME="FirstGroupNode"/>
+</node>
+<node TEXT="sincrone" ID="ID_584715709" CREATED="1797099465904" MODIFIED="1797099471855"/>
+<node TEXT="1 + 3" ID="ID_452334517" CREATED="1797099474087" MODIFIED="1797099481006"/>
+<node TEXT="" ID="ID_1574749768" CREATED="1797099506415" MODIFIED="1797099524281">
+<hook NAME="SummaryNode"/>
+<hook NAME="AlwaysUnfoldedNode"/>
+<node TEXT="RPO = 0" ID="ID_1907298701" CREATED="1797099506423" MODIFIED="1797099528143" HGAP_QUANTITY="23.5 pt" VSHIFT_QUANTITY="-7 pt"/>
+</node>
+</node>
+<node TEXT="Dati/log" ID="ID_650252479" CREATED="1797099542789" MODIFIED="1797099549735">
+<node TEXT="SSD Locale" ID="ID_1065601683" CREATED="1797099549753" MODIFIED="1797099553985"/>
+</node>
+<node TEXT="come always on avail.groups (su VM)" ID="ID_979706818" CREATED="1797099568359" MODIFIED="1797099593882"/>
+</node>
+<node TEXT="hyperscale" ID="ID_665763485" CREATED="1797099271377" MODIFIED="1797099276723">
+<node TEXT="microservizi (compute e storage separati)" ID="ID_583098661" CREATED="1797099603263" MODIFIED="1797099631792"/>
+<node TEXT="max 128Tb" ID="ID_469896985" CREATED="1797099611014" MODIFIED="1797099615192"/>
+<node TEXT="replica asincrona" ID="ID_1167215693" CREATED="1797099615541" MODIFIED="1797099645571"/>
+<node TEXT="altamente scalabile" ID="ID_507477317" CREATED="1797099645889" MODIFIED="1797099654837"/>
+</node>
+</node>
+</node>
+<node TEXT="Cosmos DB" POSITION="top_or_left" ID="ID_575079876" CREATED="1610381622020" MODIFIED="1797099761348" HGAP_QUANTITY="67.56098 pt" VSHIFT_QUANTITY="-42.14634 pt">
+<edge COLOR="#0000ff"/>
+<node TEXT="caratteristiche" ID="ID_317662625" CREATED="1610381622020" MODIFIED="1797099777150" HGAP_QUANTITY="14.87805 pt" VSHIFT_QUANTITY="-18.43903 pt">
+<node TEXT="bassa latenza" ID="ID_891345240" CREATED="1797099779267" MODIFIED="1797099781710"/>
+<node TEXT="replica globale" ID="ID_1689382392" CREATED="1797099782188" MODIFIED="1797099788084"/>
+<node TEXT="scala orizzontalmente (request units)" ID="ID_176931679" CREATED="1797099899251" MODIFIED="1797099998147"/>
+<node TEXT="partition keys" ID="ID_1449747554" CREATED="1797100006858" MODIFIED="1797100012228">
+<node TEXT="Distribuzione dati" ID="ID_879452994" CREATED="1797100193811" MODIFIED="1797100198034"/>
+</node>
+</node>
+<node TEXT="consistency level&#xa;(ultimo dato)" ID="ID_1522387997" CREATED="1610381622021" MODIFIED="1797100562463">
+<node TEXT="Strong" ID="ID_632661715" CREATED="1797100223131" MODIFIED="1797100278203">
+<node TEXT="garantito" ID="ID_1039090709" CREATED="1797100566228" MODIFIED="1797100569670"/>
+</node>
+<node TEXT="Bounded staleness" ID="ID_1841158019" CREATED="1797100247497" MODIFIED="1797100258043">
+<node TEXT="ritardo configurabile" ID="ID_1493227352" CREATED="1797100398769" MODIFIED="1797100410858"/>
+</node>
+<node TEXT="Session" ID="ID_902123380" CREATED="1797100258425" MODIFIED="1797100260489">
+<node TEXT="x utente" ID="ID_1808922237" CREATED="1797100296401" MODIFIED="1797100300630"/>
+</node>
+<node TEXT="Consistent prefix" ID="ID_1274670307" CREATED="1797100260759" MODIFIED="1797100268296">
+<node TEXT="rispetto all&apos;ordine" ID="ID_843822809" CREATED="1797100637497" MODIFIED="1797100641333"/>
+</node>
+<node TEXT="Eventual" ID="ID_1732064654" CREATED="1797100268597" MODIFIED="1797100274091">
+<node TEXT="no garanzia" ID="ID_224694217" CREATED="1797100425560" MODIFIED="1797100630630"/>
+</node>
+</node>
+</node>
+<node TEXT="Sicurezza" POSITION="top_or_left" ID="ID_90823870" CREATED="1610381622019" MODIFIED="1797100732163" HGAP_QUANTITY="56.14634 pt" VSHIFT_QUANTITY="-61.46342 pt">
+<edge COLOR="#00ffff"/>
+<node TEXT="@Rest" ID="ID_1201198400" CREATED="1610381622019" MODIFIED="1797099684090" HGAP_QUANTITY="15.7561 pt" VSHIFT_QUANTITY="-15.80488 pt">
+<node TEXT="TDE (transparent data encryption)" ID="ID_497895916" CREATED="1797099708017" MODIFIED="1797099725052"/>
+</node>
+<node TEXT="in transit" ID="ID_1615683347" CREATED="1610381622019" MODIFIED="1797099698075" HGAP_QUANTITY="17.5122 pt" VSHIFT_QUANTITY="3.5122 pt">
+<node TEXT="TLS 1.2" ID="ID_1088612942" CREATED="1797099727515" MODIFIED="1797099731507"/>
+</node>
+<node TEXT="in use" ID="ID_237619236" CREATED="1797099671756" MODIFIED="1797099694443">
+<node TEXT="Dynamic data masking" ID="ID_726749498" CREATED="1797099734505" MODIFIED="1797099739490"/>
+</node>
+</node>
+</node>
+</map>

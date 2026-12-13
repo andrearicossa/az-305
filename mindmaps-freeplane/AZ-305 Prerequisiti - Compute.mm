@@ -1,0 +1,215 @@
+<map version="freeplane 1.12.15">
+<!--To view this file, download free mind mapping software Freeplane from https://www.freeplane.org -->
+<bookmarks/>
+<node TEXT="Compute&#xa;(Prerequisiti)" FOLDED="false" ID="ID_191153586" CREATED="1610381622013" MODIFIED="1797096687167" ICON_SIZE="36 pt" STYLE="oval">
+<font SIZE="22"/>
+<hook NAME="MapStyle" zoom="0.35049382">
+    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" auto_compact_layout="true" fit_to_viewport="false" show_icons="BESIDE_NODES" associatedTemplateLocation="template:/BuzanMap.mm" showTagCategories="false" show_tags="UNDER_NODES" show_note_icons="true" show_icon_for_attributes="true"/>
+    <tags category_separator="::"/>
+
+<map_styles>
+<stylenode LOCALIZED_TEXT="styles.root_node" STYLE="oval" UNIFORM_SHAPE="true" VGAP_QUANTITY="24 pt">
+<font SIZE="24"/>
+<stylenode LOCALIZED_TEXT="styles.predefined" POSITION="bottom_or_right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="default" ID="ID_12905907" ICON_SIZE="12 pt" COLOR="#000000" STYLE="fork">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#000000" WIDTH="2" TRANSPARENCY="200" DASH="" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="ID_12905907" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+<font NAME="SansSerif" SIZE="10" BOLD="false" ITALIC="false"/>
+<richcontent TYPE="DETAILS" CONTENT-TYPE="plain/auto"/>
+<richcontent TYPE="NOTE" CONTENT-TYPE="plain/auto"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.details"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.tags">
+<font SIZE="10"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.attributes">
+<font SIZE="9"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.note" COLOR="#000000" BACKGROUND_COLOR="#ffffff" TEXT_ALIGN="LEFT"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.floating">
+<edge STYLE="hide_edge"/>
+<cloud COLOR="#f0f0f0" SHAPE="ROUND_RECT"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.selection" BACKGROUND_COLOR="#afd3f7" BORDER_COLOR_LIKE_EDGE="false" BORDER_COLOR="#afd3f7"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.user-defined" POSITION="bottom_or_right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="styles.topic" COLOR="#18898b" STYLE="fork">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.subtopic" COLOR="#cc3300" STYLE="fork">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.subsubtopic" COLOR="#669900">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.important" ID="ID_520072399">
+<icon BUILTIN="yes"/>
+<arrowlink COLOR="#003399" TRANSPARENCY="255" DESTINATION="ID_520072399"/>
+</stylenode>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.AutomaticLayout" POSITION="bottom_or_right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level.root" ICON_SIZE="64 pt" COLOR="#000000" STYLE="oval" SHAPE_HORIZONTAL_MARGIN="10 pt" SHAPE_VERTICAL_MARGIN="10 pt">
+<font NAME="Segoe Print" SIZE="22"/>
+<edge COLOR="#ffffff"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,1" ICON_SIZE="32 px" COLOR="#000000" BACKGROUND_COLOR="#ffffcc" STYLE="bubble" SHAPE_HORIZONTAL_MARGIN="2.6 pt" SHAPE_VERTICAL_MARGIN="2.6 pt" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="18" BOLD="false" ITALIC="true"/>
+<edge STYLE="sharp_bezier" WIDTH="8"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,2" ICON_SIZE="28 px" COLOR="#000000" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="16"/>
+<edge STYLE="bezier" WIDTH="4"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,3" ICON_SIZE="24 px" COLOR="#000000" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="14"/>
+<edge STYLE="bezier" WIDTH="3"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,4" ICON_SIZE="24 px" COLOR="#111111" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="13"/>
+<edge STYLE="bezier" WIDTH="2"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,5" ICON_SIZE="24 px" BORDER_WIDTH_LIKE_EDGE="true">
+<font SIZE="12"/>
+<edge STYLE="bezier" WIDTH="1"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,6" ICON_SIZE="24 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,7" ICON_SIZE="16 px">
+<font SIZE="10"/>
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,8" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,9" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,10" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,11" ICON_SIZE="16 px">
+<edge STYLE="bezier"/>
+</stylenode>
+</stylenode>
+</stylenode>
+</map_styles>
+</hook>
+<hook NAME="AutomaticEdgeColor" COUNTER="21" RULE="ON_BRANCH_CREATION"/>
+<hook NAME="accessories/plugins/AutomaticLayout.properties" VALUE="ALL"/>
+<edge COLOR="#ffffff"/>
+<node TEXT="VM" POSITION="bottom_or_right" ID="ID_1000307595" CREATED="1797096682743" MODIFIED="1797096713312" HGAP_QUANTITY="25 pt" VSHIFT_QUANTITY="-48 pt">
+<edge COLOR="#00ffff"/>
+<node TEXT="Sizing" ID="ID_325518475" CREATED="1797096713318" MODIFIED="1797096716920">
+<node TEXT="Size" ID="ID_1165134485" CREATED="1797096716928" MODIFIED="1797096726742"/>
+<node TEXT="Storage" ID="ID_1375892397" CREATED="1797096731610" MODIFIED="1797096733390"/>
+<node TEXT="Network" ID="ID_737717658" CREATED="1797096733723" MODIFIED="1797096737399"/>
+</node>
+<node TEXT="Family" ID="ID_1926482520" CREATED="1797096741517" MODIFIED="1797096882154">
+<node TEXT="B - Dev" ID="ID_434867519" CREATED="1797096764497" MODIFIED="1797096772589"/>
+<node TEXT="D - General" ID="ID_684487838" CREATED="1797096773755" MODIFIED="1797096777975"/>
+<node TEXT="E - Memory" ID="ID_1788525848" CREATED="1797096778308" MODIFIED="1797096783425"/>
+<node TEXT="F - Compute" ID="ID_1124933356" CREATED="1797096783661" MODIFIED="1797096789194"/>
+<node TEXT="M - Database" ID="ID_1397926678" CREATED="1797096789478" MODIFIED="1797096795281"/>
+<node TEXT="L - Storage" ID="ID_395671256" CREATED="1797096795615" MODIFIED="1797096800500"/>
+<node TEXT="N - GPU" ID="ID_1679035611" CREATED="1797096802224" MODIFIED="1797096805524"/>
+</node>
+<node TEXT="Options" ID="ID_1339526354" CREATED="1797096813018" MODIFIED="1797096820917">
+<node TEXT="Family - VCPU - Disk - Generation&#xa;    D          2          S            V5" ID="ID_1046227065" CREATED="1797096820922" MODIFIED="1797096874395"/>
+</node>
+<node TEXT="Scaling" ID="ID_1563178071" CREATED="1797096885240" MODIFIED="1797096889167">
+<node TEXT="Scale set" ID="ID_1016229162" CREATED="1797096889609" MODIFIED="1797096892996">
+<node TEXT="group identical VM" ID="ID_1588814976" CREATED="1797096903180" MODIFIED="1797096924722"/>
+<node TEXT="+ Load balancing" ID="ID_9255331" CREATED="1797096926112" MODIFIED="1797096930164"/>
+</node>
+<node TEXT="Availability set" ID="ID_1094813748" CREATED="1797096893338" MODIFIED="1797096899694">
+<node TEXT="Update domain" ID="ID_1432212289" CREATED="1797096934633" MODIFIED="1797096940158"/>
+<node TEXT="Fault domain" ID="ID_692613541" CREATED="1797096940426" MODIFIED="1797096948360"/>
+</node>
+</node>
+</node>
+<node TEXT="Desktop" POSITION="bottom_or_right" ID="ID_975036560" CREATED="1797096984851" MODIFIED="1797096987752">
+<edge COLOR="#7c0000"/>
+</node>
+<node TEXT="Container" POSITION="bottom_or_right" ID="ID_508764849" CREATED="1797096988059" MODIFIED="1797097379078">
+<edge COLOR="#00007c"/>
+<node TEXT="App service" ID="ID_465178952" CREATED="1797096997990" MODIFIED="1797097419401" BORDER_DASH_LIKE_EDGE="false" BORDER_DASH="DASHES" STYLE="rectangle">
+<edge STYLE="bezier" DASH="DASHES"/>
+</node>
+<node TEXT="ACI" ID="ID_1162216223" CREATED="1797097001502" MODIFIED="1797097004930">
+<node TEXT="+ semplice" ID="ID_1279658758" CREATED="1797097445693" MODIFIED="1797097457545"/>
+<node TEXT="paas singolo container" ID="ID_334117904" CREATED="1797097453613" MODIFIED="1797097477657"/>
+<node TEXT="no autoscale" ID="ID_112015707" CREATED="1797097464558" MODIFIED="1797097468065"/>
+</node>
+<node TEXT="ACA" ID="ID_791960611" CREATED="1797097005270" MODIFIED="1797097007419">
+<node TEXT="scaling" ID="ID_939638602" CREATED="1797097482837" MODIFIED="1797097485121"/>
+<node TEXT="load balancing" ID="ID_888749967" CREATED="1797097485334" MODIFIED="1797097489242"/>
+</node>
+<node TEXT="AKS" ID="ID_666486283" CREATED="1797097007647" MODIFIED="1797097011387">
+<node TEXT="orchestration" ID="ID_1812900569" CREATED="1797097497511" MODIFIED="1797097605727">
+<arrowlink DASH="7 7" DESTINATION="ID_334117904"/>
+</node>
+</node>
+</node>
+<node TEXT="Less oper.effort" LOCALIZED_STYLE_REF="styles.subtopic" POSITION="bottom_or_right" ID="ID_1369247281" CREATED="1797098200863" MODIFIED="1797098434296" HGAP_QUANTITY="-447 pt" VSHIFT_QUANTITY="119 pt">
+<arrowlink DESTINATION="ID_1283472290" STARTINCLINATION="-32 pt;-0.5 pt;" ENDINCLINATION="-30.5 pt;-0.5 pt;" STARTARROW="DEFAULT" ENDARROW="NONE"/>
+<hook NAME="FreeNode"/>
+</node>
+<node TEXT="More Control" LOCALIZED_STYLE_REF="styles.subtopic" POSITION="bottom_or_right" ID="ID_1283472290" CREATED="1797098123288" MODIFIED="1797098439502" HGAP_QUANTITY="-344 pt" VSHIFT_QUANTITY="317.5 pt">
+<hook NAME="FreeNode"/>
+</node>
+<node TEXT="AI/ML/IoT" POSITION="top_or_left" ID="ID_1248729941" CREATED="1797097760540" MODIFIED="1797097768406">
+<edge COLOR="#7c007c"/>
+<node TEXT="AI" ID="ID_438074295" CREATED="1797097771171" MODIFIED="1797097813789">
+<node TEXT="Prebuild" ID="ID_196888152" CREATED="1797097814882" MODIFIED="1797097816710"/>
+<node TEXT="OpenAI" ID="ID_1869094462" CREATED="1797097817002" MODIFIED="1797097820759"/>
+<node TEXT="Azure AI" ID="ID_1582032242" CREATED="1797097821116" MODIFIED="1797097823261">
+<node TEXT="speech" ID="ID_1389415487" CREATED="1797097824332" MODIFIED="1797097838974"/>
+<node TEXT="language" ID="ID_1462346651" CREATED="1797097839195" MODIFIED="1797097841534"/>
+<node TEXT="vision" ID="ID_1999928435" CREATED="1797097841772" MODIFIED="1797097844838"/>
+<node TEXT="document processing" ID="ID_365238538" CREATED="1797097845132" MODIFIED="1797097850376"/>
+</node>
+</node>
+<node TEXT="ML" ID="ID_815056127" CREATED="1797097859555" MODIFIED="1797097861438">
+<node TEXT="custom models" ID="ID_1628280349" CREATED="1797097863940" MODIFIED="1797097867485"/>
+</node>
+<node TEXT="IoT" ID="ID_1282702346" CREATED="1797097868690" MODIFIED="1797097872229">
+<node TEXT="Hub" ID="ID_1552397889" CREATED="1797097872702" MODIFIED="1797097883749">
+<node TEXT="Bidirezionale" ID="ID_532112661" CREATED="1797097893333" MODIFIED="1797097898154"/>
+</node>
+<node TEXT="Central" ID="ID_1659670749" CREATED="1797097884260" MODIFIED="1797097886638">
+<node TEXT="IoT Platform" ID="ID_598353901" CREATED="1797097908748" MODIFIED="1797097913510"/>
+</node>
+<node TEXT="Edge" ID="ID_448209046" CREATED="1797097886956" MODIFIED="1797097888781">
+<node TEXT="Extended device" ID="ID_1892385096" CREATED="1797097915995" MODIFIED="1797097924645"/>
+</node>
+</node>
+</node>
+<node TEXT="Az Functions" POSITION="top_or_left" ID="ID_763003460" CREATED="1797097617522" MODIFIED="1797097633122">
+<edge COLOR="#007c00"/>
+<node TEXT="event driven" ID="ID_1916445355" CREATED="1797097633129" MODIFIED="1797097664196"/>
+<node TEXT="serverless" ID="ID_1032091471" CREATED="1797097643460" MODIFIED="1797097668398"/>
+<node TEXT="autoscale" ID="ID_86008943" CREATED="1797097669370" MODIFIED="1797097672174"/>
+<node TEXT="state less" ID="ID_870240185" CREATED="1797097672387" MODIFIED="1797097724519"/>
+<node TEXT="Durable functions -&gt; state full" ID="ID_105171559" CREATED="1797097725340" MODIFIED="1797097744126"/>
+</node>
+<node TEXT="Hosting" POSITION="top_or_left" ID="ID_1179806392" CREATED="1797097939524" MODIFIED="1797097942335">
+<edge COLOR="#007c7c"/>
+<node TEXT="App service" ID="ID_1605333403" CREATED="1797097945164" MODIFIED="1797097948686">
+<node TEXT="caratteristiche" ID="ID_103406214" CREATED="1797097988874" MODIFIED="1797097992125">
+<node TEXT="deploy" ID="ID_449678549" CREATED="1797097992898" MODIFIED="1797098001287"/>
+<node TEXT="management" ID="ID_1027691804" CREATED="1797098001636" MODIFIED="1797098005223"/>
+<node TEXT="autoscale" ID="ID_1052274482" CREATED="1797098005780" MODIFIED="1797098007422"/>
+<node TEXT="load balance" ID="ID_282415305" CREATED="1797098007635" MODIFIED="1797098010863"/>
+<node TEXT="HA" ID="ID_1499756221" CREATED="1797098011059" MODIFIED="1797098013880"/>
+<node TEXT="https" ID="ID_855640179" CREATED="1797098014195" MODIFIED="1797098015938"/>
+</node>
+<node TEXT="Webapp" ID="ID_52864879" CREATED="1797098021268" MODIFIED="1797098024981"/>
+<node TEXT="API" ID="ID_1164115622" CREATED="1797098025227" MODIFIED="1797098029294"/>
+<node TEXT="Webjobs" ID="ID_1576008066" CREATED="1797098032931" MODIFIED="1797098035471"/>
+<node TEXT="Mobile" ID="ID_1116488642" CREATED="1797098035683" MODIFIED="1797098040430"/>
+</node>
+<node TEXT="Container" ID="ID_823830309" CREATED="1797097948971" MODIFIED="1797097954325"/>
+<node TEXT="VM" ID="ID_536115708" CREATED="1797097955084" MODIFIED="1797097956311"/>
+</node>
+</node>
+</map>
